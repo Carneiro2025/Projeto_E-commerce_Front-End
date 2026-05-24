@@ -1,0 +1,59 @@
+{
+  "empresa": {
+    "nome": "Auto Peças Carneiro",
+    "titulo": "Teleatendimento"
+  },
+  "menu": [
+    {
+      "nome": "Peças Mecânica",
+      "link": "Primeira tela.html"
+    },
+    {
+      "nome": "Peças Funilaria",
+      "link": "Segunda tela.html"
+    },
+    {
+      "nome": "Acessório Leve",
+      "link": "Terceira tela.html"
+    },
+    {
+      "nome": "Ferramentas",
+      "link": "Quarta tela.html"
+    },
+    {
+      "nome": "Pneus",
+      "link": "Quinta tela.html"
+    }
+  ],
+  "institucional": {
+    "missao": "Oferecer autopeças de qualidade com atendimento confiável, garantindo segurança, desempenho e satisfação aos nossos clientes.",
+    "visao": "Ser reconhecida como a principal referência em autopeças na região, pela qualidade dos produtos e excelência no atendimento."
+  },
+  "servicos": [
+    {
+      "titulo": "Peças Automotivas",
+      "icone": "🔧",
+      "descricao": "Peças originais e de alta qualidade para diversas marcas e modelos."
+    },
+    {
+      "titulo": "Atendimento Especializado",
+      "icone": "🚗",
+      "descricao": "Equipe preparada para ajudar o cliente a encontrar a peça ideal."
+    },
+    {
+      "titulo": "Entrega Rápida",
+      "icone": "⚙️",
+      "descricao": "Agilidade na separação e entrega das peças."
+    }
+  ],
+  "contato": {
+    "telefone": "(81) 99999-9999",
+    "email": "contato@autopecas.com",
+    "cidade": "Recife - PE"
+  },
+  "horario": {
+    "semana": "08h às 18h",
+    "sabado": "08h às 13h",
+    "domingo": "Fechado"
+  }
+}

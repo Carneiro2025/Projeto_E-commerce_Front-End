@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Cadastro de Pedido de Peças</title>
+  <link rel="stylesheet" href="style2.css">
+</head>
+<body>
+  <div class="container">
+    <h2>Cadastro de Pedido de Peças</h2>
+    <form>
+      <label for="cliente">Nome do Cliente</label>
+      <input type="text" id="cliente" name="cliente" required>
+
+      <label for="peca">Peça</label>
+      <select id="peca" name="peca" required>
+        <option value="">Selecione a peça</option>
+        <option value="parafuso">Parafuso</option>
+        <option value="porca">Porca</option>
+        <option value="arruela">Arruela</option>
+        <option value="rolamento">Rolamento</option>
+        
+      </select>
+
+      <label for="quantidade">Quantidade</label>
+      <input type="number" id="quantidade" name="quantidade" min="1" required>
+
+      <label for="observacoes">Observações</label>
+      <textarea id="observacoes" name="observacoes" rows="4"></textarea>
+
+      <button type="submit">Cadastrar Pedido</button>
+    </form>
+  </div>
+  </section>
+   <a href="Menu.html"><button>Voltar</button></a>
+    <footer class="footer">
+  <div class="footer-container">
+    
+    <div class="footer-brand">
+      <h3>Auto Peças</h3>
+      <p>
+        Qualidade, confiança e agilidade para manter seu veículo sempre em movimento.
+      </p>
+    </div>
+
+    <div class="footer-info">
+      <h4>Horário de Atendimento</h4>
+      <p>Segunda a Sexta: 08h às 18h</p>
+      <p>Sábado: 08h às 13h</p>
+      <p>Domingos e Feriados: Fechado</p>
+    </div>
+
+    <div class="footer-contact">
+      <h4>Contato</h4>
+      <p>📞 (81) 99999-9999</p>
+      <p>📧 contato@autopecas.com</p>
+      <p>📍 Recife - PE</p>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2026 Auto Peças — Todos os direitos reservados.</p>
+    <p>Desenvolvido para Projeto Responsivo</p>
+  </div>
+</footer>
+
+</body>
+</html>
+
+
+
+
+
+

@@ -1,0 +1,220 @@
+/* RESET */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BODY */
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #0d0d0d;
+    color: #f5f5f5;
+    line-height: 1.6;
+}
+
+/* HEADER */
+header{
+    background: #111;
+    color: #f5f5f5;
+    padding: 20px;
+    text-align: center;
+    border-bottom: 2px solid #f39c12;
+}
+
+header h1{
+    margin-bottom: 20px;
+    font-size: 40px;
+    color: #f39c12;
+}
+
+/* MENU */
+nav ul{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    list-style: none;
+    gap: 15px;
+}
+
+nav ul li a{
+    text-decoration: none;
+    color: white;
+    background: #1f1f1f;
+    border: 1px solid #f39c12;
+    padding: 10px 18px;
+    border-radius: 8px;
+    transition: 0.3s;
+    font-weight: bold;
+}
+
+nav ul li a:hover{
+    background: #f39c12;
+    color: #111;
+}
+
+/* MAIN */
+.container{
+    max-width: 1000px;
+    margin: 50px auto;
+    background: #1a1a1a;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.5);
+}
+
+.container h2{
+    color: #f39c12;
+    margin-bottom: 10px;
+    margin-top: 20px;
+    font-size: 30px;
+}
+
+.container p{
+    margin-bottom: 20px;
+    color: #cfcfcf;
+    font-size: 18px;
+}
+
+/* SECTION SERVIÇOS */
+.conteudo{
+    padding: 70px 20px;
+}
+
+.titulo-section{
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.titulo-section h2{
+    font-size: 38px;
+    color: #f39c12;
+    margin-bottom: 15px;
+}
+
+.titulo-section p{
+    max-width: 700px;
+    margin: auto;
+    color: #bdbdbd;
+    font-size: 18px;
+}
+
+/* CARDS */
+.cards-servicos{
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.card-servico{
+    background: #1f1f1f;
+    width: 320px;
+    padding: 30px;
+    border-radius: 15px;
+    text-align: center;
+    border: 1px solid #2c2c2c;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.4);
+    transition: 0.3s;
+}
+
+.card-servico:hover{
+    transform: translateY(-10px);
+    border-color: #f39c12;
+}
+
+.icone{
+    font-size: 50px;
+    margin-bottom: 20px;
+    color: #f39c12;
+}
+
+.card-servico h3{
+    color: #f39c12;
+    margin-bottom: 15px;
+}
+
+.card-servico p{
+    color: #cfcfcf;
+}
+
+/* FOOTER */
+.footer{
+    background: #000;
+    color: white;
+    padding: 50px 20px 20px;
+    border-top: 2px solid #f39c12;
+}
+
+.footer-container{
+    max-width: 1200px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.footer h3,
+.footer h4{
+    color: #f39c12;
+    margin-bottom: 15px;
+}
+
+.footer p{
+    color: #bdbdbd;
+    margin-bottom: 8px;
+}
+
+.footer-brand,
+.footer-info,
+.footer-contact{
+    flex: 1;
+    min-width: 250px;
+}
+
+.footer-bottom{
+    border-top: 1px solid #333;
+    margin-top: 30px;
+    padding-top: 15px;
+    text-align: center;
+    color: #777;
+    font-size: 14px;
+}
+
+/* RESPONSIVO */
+@media (max-width: 768px){
+
+    header h1{
+        font-size: 30px;
+    }
+
+    nav ul{
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .container{
+        margin: 20px;
+        padding: 25px;
+    }
+
+    .titulo-section h2{
+        font-size: 30px;
+    }
+
+    .card-servico{
+        width: 100%;
+        max-width: 350px;
+    }
+
+    .footer-container{
+        flex-direction: column;
+        text-align: center;
+    }
+
+}
+
+
+
+
